@@ -1,0 +1,100 @@
+
+/* Basic page styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f1f5f9;
+  color: #243447;
+  margin: 0;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+/* Main heading */
+h1 {
+  background-color: #17324d;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+/* Section headings */
+h2 {
+  color: #17324d;
+  border-bottom: 2px solid #087e8b;
+  padding-bottom: 8px;
+  margin-top: 30px;
+}
+
+/* Application lists */
+ul {
+  background-color: white;
+  padding: 20px 20px 20px 40px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* Individual applications */
+li {
+  padding: 6px 0;
+}
+
+/* Summary information */
+#summary,
+#role-total {
+  font-weight: bold;
+  color: #17324d;
+}
+}
+
+/* Application form */
+form {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  max-width: 500px;
+}
+
+/* Form labels */
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+/* Input boxes */
+input {
+  width: 100%;
+  max-width: 450px;
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+/* Add application button */
+button {
+  background-color: #087e8b;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Button hover effect */
+button:hover {
+  background-color: #065f68;
+}
+
+/* Responsive layout for larger screens */
+@media (min-width: 768px) {
+  body {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px;
+  }
+}
