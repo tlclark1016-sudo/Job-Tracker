@@ -45,7 +45,7 @@ li {
   font-weight: bold;
   color: #17324d;
 }
-}
+
 
 /* Application form */
 form {
@@ -97,4 +97,4 @@ button:hover {
     margin: 0 auto;
     padding: 30px;
   }
-
+}
