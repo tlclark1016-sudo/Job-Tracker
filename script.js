@@ -43,7 +43,9 @@ const applications = [
   { company: "Lighthouse Nonprofit Network", role: "Technical Support Specialist", daysAgo: 18, status: "applied", replied: false },
   { company: "Redwood Payroll", role: "Junior Data Analyst", daysAgo: 30, status: "applied", replied: false },
   { company: "Sunrise Home Care", role: "Technical Support Specialist", daysAgo: 24, status: "rejected", replied: true },
-];function isActive(application) {
+];  
+
+function isActive(application) {
   return application.status === "applied" || application.status === "interview";
 }
 
@@ -102,7 +104,7 @@ function drawRoleSummary() {
     roleSummary.append(item);
   }
 
- roleTotal.textContent = `Total applications: ${applications.length} | Unique job roles: ${roles.length}`;
+   roleTotal.textContent = `Total applications: ${applications.length} | Unique job roles: ${roles.length}`;
 }
 
 drawReport();
@@ -114,14 +116,14 @@ const roleInput = document.querySelector("#role");
 
 addForm.addEventListener("submit", function (event) {
   event.preventDefault();
-const company = companyInput.value.trim();
-const role = roleInput.value.trim();
+  const company = companyInput.value.trim();
+  const role = roleInput.value.trim();
 
-if (company === "" || role === "") {
-  return;
-}
-applications.push({ company: company, role: roleInput.value.trim(), daysAgo: 0, status: "applied", replied: false });
-drawReport();
-drawRoleSummary();
-addForm.reset();
+  if (company === "" || role === "") {
+    return;
+  }
+  applications.push({ company: company, role: roleInput.value.trim(), daysAgo: 0, status: "applied", replied: false });
+  drawReport();
+  drawRoleSummary();
+  addForm.reset();
   });
