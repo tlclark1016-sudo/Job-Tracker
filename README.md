@@ -18,8 +18,7 @@ It keeps track of the application process and lets you know where you are at wit
 You need nothing installed.
 
 
-1. Open the https://github.com/tlclark1016-sudo/Job-Tracker.git
-
+1. Open the https://github.com/tlclark1016-sudo/Job-Tracker
 
 2.Application Summary by Job Role
 
