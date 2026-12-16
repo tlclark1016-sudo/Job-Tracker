@@ -18,13 +18,9 @@ It keeps track of the application process and lets you know where you are at wit
 You need nothing installed.
 
 
-1. Open the https://github.com/tlclark1016-sudo/Job-Tracker
+1. Open the  https://tlclark1016-sudo.github.io/Job-Tracker/
 
-2.Application Summary by Job Role
-
-Office Systems Assistant: 5 applications Operations Analyst: 2 applications Junior Data Analyst: 6 applications Junior Web Developer: 5 applications
-
-Total applications: 40 | Unique job roles: 10
+2.The Monday Report, application summary by jobs role, and the form for adding applications.
 
 Or click "Code", then "Download ZIP", unzip the folder, and open `index.html` in your browser.
 
